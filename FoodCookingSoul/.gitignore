@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+
+# Secrets
+appsettings.Development.json
+appsettings.Local.json
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Rider / VS Code
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"$PATH:/usr/local/bin:/opt/homebrew/bin\")",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/petetr/.nvm/alias/**)",
+      "Bash(~/.nvm/versions/node/v24.15.0/bin/npx skills@latest add mattpocock/skills)"
+    ]
+  }
+}
